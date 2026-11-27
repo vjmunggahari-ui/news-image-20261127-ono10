@@ -1,0 +1,1 @@
+{"description":"The World Today — Friday 27 November 2026: 39 stories, 9 regions, 14 drawn scenes. A newspaper front page summing up 27 November's world news in one 1024x1024 image.","license":"MIT","main":"main.ts","name":"news-image-20261127","scripts":{"start":"node main.ts"},"version":"1.0.0"}
